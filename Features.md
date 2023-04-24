@@ -1,13 +1,29 @@
 ## 1. `tests_bin` crate
 ### 1.1. Organize your unit tests with one relative path.
+Without `tests_bin`, the module [path](https://doc.rust-lang.org/reference/items/modules.html#the-path-attribute) attribute is always relative to the Rust code file. With big projects with a lot of hierarchy, it becomes confusing when you want to put your unit tests outside your `src` folder and refactoring / moving code might break the path link.
 
-### 1.2. Add attribute macro directly above your item for easier unit tests tracking.
+With `tests_bin`, path are always relative to the `bin` folder (by default it is `tests/unit`). Since it always start with the same path, moving and refactoring code never break the path link.
+
+Example for a file located at `src/frame/display/linux/x11/frame.rs`.
+```rust
+// Without tests_bin
+#[path = "../../../../../tests/unit/foo.rs"] 
+mod foo_tests;
+pub fn foo() {}
+
+// With tests_bin
+#[unit_tests("foo.rs")]
+pub fn foo() {}
+```
+### 1.2. Automatically create your unit tests module name.
+
+### 1.3. Add attribute macro directly above your item for easier unit tests tracking.
 
 
-### 1.3. Work with rust-analyzer to run your tests.
+### 1.4. Work with rust-analyzer to run your tests.
 
 
-### 1.4. Unit tests folder path is customizable.
+### 1.5. Unit tests folder path is customizable.
 
 ## 2. `rust-tests-bin` extension
 
