@@ -1,18 +1,18 @@
 ### 1. module is not supported in `trait`s or `impl`s
-**Cause :** Unit tests macro written directly in impl{} section.
-
-**Solution :**
+**Cause :** Unit tests macro written directly in impl{} section.<br>
+**Solution :** Put macro above impl{}.<br>
+**Example**
 <br>
-*Instead of*
 ```rust
+// Incorrect
 struct foo{}
 impl foo {
-    #[unit_tests("foo.rs")] // <<<<< This cause the error.
+    #[unit_tests("foo.rs")] // <<<<< This cause the error when used in impl.
     pub fn new(){}
 }
 ```
-*Do*
 ```rust
+// Correct
 struct foo{}
 #[unit_tests("foo.rs")] // <<<<<< Put attribute above impl.
 impl foo {
