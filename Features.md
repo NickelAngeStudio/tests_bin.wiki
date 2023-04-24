@@ -16,6 +16,16 @@ pub fn foo() {}
 pub fn foo() {}
 ```
 ### 1.2. Automatically create your unit tests module name.
+`tests_bin` automatically generate the unit tests module name if not specified in 2nd argument.
+```rust
+// Will create a module named pub_fn_foo.
+#[unit_tests("foo.rs")]
+pub fn foo() {}
+
+// Will create a module named foo_tests.
+#[unit_tests("foo.rs", "foo_tests")]
+pub fn foo() {}
+```
 
 ### 1.3. Add attribute macro directly above your item for easier unit tests tracking.
 
