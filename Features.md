@@ -1,5 +1,5 @@
 [1. Crate](todo)<br>
-&nbsp;&nbsp;&nbsp;&nbsp;[1.1. Organize your unit tests with one relative.](todo)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[1.1. Organize your unit tests with one relative path.](todo)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;[1.2. Automatically create your unit tests module name.](todo)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;[1.3. Add attribute macro directly above your item for easier unit tests tracking.](todo)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;[1.4. Work with rust-analyzer to run your tests.](todo)<br>
