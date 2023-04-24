@@ -1,17 +1,15 @@
 [1. `tests_bin` crate](todo)<br>
-[1.1. Organize your unit tests with one relative.](todo)<br>
-[1.2. Automatically create your unit tests module name.](todo)<br>
-[1.3. Add attribute macro directly above your item for easier unit tests tracking.](todo)<br>
-[1.4. Work with rust-analyzer to run your tests.](todo)<br>
-[1.5. Unit tests folder path is customizable.](todo)<br>
-
-
+&nbsp;&nbsp;&nbsp;&nbsp;[1.1. Organize your unit tests with one relative.](todo)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[1.2. Automatically create your unit tests module name.](todo)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[1.3. Add attribute macro directly above your item for easier unit tests tracking.](todo)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[1.4. Work with rust-analyzer to run your tests.](todo)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[1.5. Unit tests folder path is customizable.](todo)<br>
 [2. `rust-tests-bin` extension](todo)<br>
-[2.1. Shortcut to create new unit tests file in bin folder.](todo)<br>
-[2.2. Open your unit tests files directly from your code.](todo)<br>
-[2.3. Shortcuts to rename and delete unit tests file.](todo)<br>
-[2.4. Customizable new unit tests file template.](todo)<br>
-[2.5. Lots of settings to fit your taste.](todo)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[2.1. Shortcut to create new unit tests file in bin folder.](todo)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[2.2. Open your unit tests files directly from your code.](todo)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[2.3. Shortcuts to rename and delete unit tests file.](todo)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[2.4. Customizable new unit tests file template.](todo)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[2.5. Lots of settings to fit your taste.](todo)<br>
 
 
 ## 1. `tests_bin` crate
