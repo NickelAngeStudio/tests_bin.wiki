@@ -1,5 +1,24 @@
-Welcome to the tests_bin wiki!
+# tests_bin Wiki
 
+The simple solution to organize Rust unit tests. VSCode extension included! 
 
-## Modifying bin default folder
-This is... 
+### [1. Features](Features)
+> Show me what `tests_bin` offer me.
+
+### [2. Getting started](Getting-started)
+> Show me how to get started with it.
+
+### [3. VSCode extension](Extension)
+> Show me the official extension.
+
+### [4. Syntax](Syntax)
+> Show me how to use it.
+
+### [5. Customization](Customization)
+> Show me how to customize it.
+
+### [6. Examples](Examples)
+> Show me some useful use cases.
+
+### [7. Troubleshooting](Troubleshooting)
+> I got an error. Show me the answers.
