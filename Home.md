@@ -1,4 +1,7 @@
-# tests_bin Wiki
+<img src="https://github.com/NickelAngeStudio/tests_bin/blob/main/tests_bin.png?raw=true" width="64" height="64" align="left"/>
+
+# WIKI
+
 
 The simple solution to organize Rust unit tests. VSCode extension included! 
 
