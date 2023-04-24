@@ -4,7 +4,7 @@ Without `tests_bin`, the module [path](https://doc.rust-lang.org/reference/items
 
 With `tests_bin`, path are always relative to the `bin` folder (by default it is `tests/unit`). Since it always start with the same path, moving and refactoring code never break the path link.
 
-Example for a file located at `src/frame/display/linux/x11/frame.rs`.
+Example for a file located at `src/frame/display/linux/x11/frame.rs` that link to `tests/unit`.
 ```rust
 // Without tests_bin
 #[path = "../../../../../tests/unit/foo.rs"] 
