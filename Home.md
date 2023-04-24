@@ -6,10 +6,10 @@
 The simple solution to organize Rust unit tests. VSCode extension included! 
 
 ### [1. Features](Features)
-> Show me what `tests_bin` offer me.
+> Show me what `tests_bin` can offer me.
 
 ### [2. Getting started](Getting-started)
-> Show me how to get started with it.
+> Show me how to install it and get started with it.
 
 ### [3. VSCode extension](Extension)
 > Show me the official extension.
