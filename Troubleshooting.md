@@ -1,3 +1,5 @@
+[1. module is not supported in `trait`s or `impl`s](#1-module-is-not-supported-in-traits-or-impls)
+
 ### 1. module is not supported in `trait`s or `impl`s
 **Cause :** Unit tests macro written directly in impl{} section.<br>
 **Solution :** Put macro above impl{}.<br>
