@@ -1,4 +1,4 @@
-<img src="https://github.com/NickelAngeStudio/tests_bin/blob/main/tests_bin.png?raw=true" width="64" height="64" align="left"/>
+<img src="https://github.com/NickelAngeStudio/tests_bin/blob/main/tests_bin.png?raw=true" width="48" height="48" align="left"/>
 
 # WIKI
 
