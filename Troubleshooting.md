@@ -1,5 +1,7 @@
 ### 1. module is not supported in `trait`s or `impl`s
-Unit tests modules cannot be written directly in impl{} section.
+**Cause :** Unit tests macro written directly in impl{} section.
+
+**Solution :**
 <br>
 *Instead of*
 ```rust
