@@ -59,6 +59,7 @@ rust-analyzer `> Run Tests | Debug` automatically appear above macro. (Open file
 ![](https://raw.githubusercontent.com/NickelAngeStudio/tests_bin/main/tests_bin_ext.png)
 
 ### 1.5. Unit tests folder path is customizable.
+The default `tests/unit` folder can be changed. [See here](Customization)
 
 ## 2. `rust-tests-bin` extension
 
