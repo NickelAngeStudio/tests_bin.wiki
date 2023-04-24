@@ -28,6 +28,30 @@ pub fn foo() {}
 ```
 
 ### 1.3. Add attribute macro directly above your item for easier unit tests tracking.
+Is this function / item tested? Is this section tested? The `#[unit_tests()]` attribute makes it easier to see which section is tested and which isn't.
+
+*It also prevent code cluttering :*
+```rust
+// Without tests_bin
+pub fn add(left:usize, right:usize) -> usize {
+    left + right
+}
+
+#[cfg(test)]
+module test_add{
+    #[test]
+    fn test_add() {
+        assert(add(1,2) == 3);
+    }
+    
+}
+
+// With tests_bin
+#[unit_tests("test_add.rs")]
+pub fn add(left:usize, right:usize) -> usize {
+    left + right
+}
+```
 
 
 ### 1.4. Work with rust-analyzer to run your tests.
