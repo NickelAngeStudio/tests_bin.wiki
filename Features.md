@@ -86,7 +86,7 @@ If your unit tests file already exists, the extension will show a shortcut to op
 ### 2.3. Shortcuts to rename and delete unit tests file.
 If your unit tests file already exists, extension can also offer options to rename and delete file. By default, `Delete file` option is hidden and need to be toggled via extension settings or by clicking on `tests_bin` in the status bar.
 
-Renaming file will automatically move the file to the new location and clean up empty folder.
+Renaming file will automatically move the file to the new location and clean up empty folder which is great during refactoring.
 
 ### 2.4. Customizable new unit tests file template.
 ### 2.5. Lots of settings to fit your taste.
