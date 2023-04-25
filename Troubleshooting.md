@@ -15,11 +15,8 @@ impl foo {
 ```
 ```rust
 // Correct
-struct foo{}
 #[unit_tests("foo.rs")] // <<<<<< Put attribute above impl.
-impl foo {
-    pub fn new(){}
-}
+struct foo{}
 ```
 
 ### 2. expected one of `;` or `{`, found `.`
