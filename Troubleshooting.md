@@ -21,3 +21,20 @@ impl foo {
     pub fn new(){}
 }
 ```
+
+### 2. expected one of `;` or `{`, found `.`
+**Cause :** Module name parameter contains invalid character.<br>
+**Solution :** Remove invalid character from module name parameter.<br>
+**Example**
+<br>
+```rust
+// Incorrect
+#[unit_tests("foo.rs", "foo.rs")] // <<<<< The `.` in second parameter cause this issue.
+struct foo{}
+```
+```rust
+// Correct
+struct foo{}
+#[unit_tests("foo.rs", "foo_rs")] // <<<<< Changed `.` for underscore `_`.
+struct foo{}
+```
