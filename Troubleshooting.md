@@ -31,7 +31,6 @@ struct foo{}
 ```
 ```rust
 // Correct
-struct foo{}
 #[unit_tests("foo.rs", "foo_rs")] // <<<<< Changed `.` for underscore `_`.
 struct foo{}
 ```
