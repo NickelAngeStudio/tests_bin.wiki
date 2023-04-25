@@ -1,5 +1,5 @@
-[1. Changing the default bin folder.]()<br>
-[2. Defining a new template for new unit tests file]()
+[1. Changing the default bin folder.](Customization#1-changing-the-default-bin-folder)<br>
+[2. Defining a new template for new unit tests file](Customization#2-defining-a-new-template-for-new-unit-tests-file)
 
 (Explain how to change base folder and default template)
 
