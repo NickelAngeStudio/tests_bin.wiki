@@ -1,4 +1,4 @@
-[1. module is not supported in `trait`s or `impl`s](#1-module-is-not-supported-in-traits-or-impls)
+[1. module is not supported in `trait`s or `impl`s](#1-module-is-not-supported-in-traits-or-impls)<br>
 [2. expected one of `;` or `{`, found `.`](Troubleshooting#2-expected-one-of--or--found-)
 
 ### 1. module is not supported in `trait`s or `impl`s
