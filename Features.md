@@ -89,4 +89,8 @@ If your unit tests file already exists, extension can also offer options to rena
 Renaming file will automatically move the file to the new location and clean up empty folder which is great during refactoring.
 
 ### 2.4. Customizable new unit tests file template.
+
+In the extension settings, you can define a `.rs` file that the content will be copied into new unit tests file.
+
 ### 2.5. Lots of settings to fit your taste.
+
