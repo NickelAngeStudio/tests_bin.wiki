@@ -78,6 +78,8 @@ The default `tests/unit` folder can be changed. [See here](Customization)
 ## 2. `rust-tests-bin` extension
 
 ### 2.1. Shortcut to create new unit tests file in bin folder.
+Extension automatically detect if unit tests file exists and show a shortcut to create it if file is missing. Upon creation, the new unit tests will be filled from a [customizable](Customize) template and the name of the file will be automatically written in the macro. Newly created file are automatically opened withing VSCode so you can code your tests right away.
+
 ### 2.2. Open your unit tests files directly from your code.
 ### 2.3. Shortcuts to rename and delete unit tests file.
 ### 2.4. Customizable new unit tests file template.
