@@ -1,15 +1,15 @@
-[1. Crate](todo)<br>
-&nbsp;&nbsp;&nbsp;&nbsp;[1.1. Organize your unit tests with one relative path.](todo)<br>
-&nbsp;&nbsp;&nbsp;&nbsp;[1.2. Automatically create your unit tests module name.](todo)<br>
-&nbsp;&nbsp;&nbsp;&nbsp;[1.3. Add attribute macro directly above your item for easier unit tests tracking.](todo)<br>
-&nbsp;&nbsp;&nbsp;&nbsp;[1.4. Work with rust-analyzer to run your tests.](todo)<br>
-&nbsp;&nbsp;&nbsp;&nbsp;[1.5. Unit tests folder path is customizable.](todo)<br>
-[2. Extension](todo)<br>
-&nbsp;&nbsp;&nbsp;&nbsp;[2.1. Shortcut to create new unit tests file in bin folder.](todo)<br>
-&nbsp;&nbsp;&nbsp;&nbsp;[2.2. Open your unit tests files directly from your code.](todo)<br>
-&nbsp;&nbsp;&nbsp;&nbsp;[2.3. Shortcuts to rename and delete unit tests file.](todo)<br>
-&nbsp;&nbsp;&nbsp;&nbsp;[2.4. Customizable new unit tests file template.](todo)<br>
-&nbsp;&nbsp;&nbsp;&nbsp;[2.5. Lots of settings to fit your taste.](todo)<br>
+[1. Crate](Features#1-tests_bin-crate)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[1.1. Organize your unit tests with one relative path.](Features#11-organize-your-unit-tests-with-one-relative-path)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[1.2. Automatically create your unit tests module name.](Features#12-automatically-create-your-unit-tests-module-name)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[1.3. Add attribute macro directly above your item for easier unit tests tracking.](Features#13-add-attribute-macro-directly-above-your-item-for-easier-unit-tests-tracking)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[1.4. Work with rust-analyzer to run your tests.](Features#14-work-with-rust-analyzer-to-run-your-tests)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[1.5. Unit tests folder path is customizable.](Features#15-unit-tests-folder-path-is-customizable)<br>
+[2. Extension](Features#2-rust-tests-bin-extension)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[2.1. Shortcut to create new unit tests file in bin folder.](Features#21-shortcut-to-create-new-unit-tests-file-in-bin-folder)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[2.2. Open your unit tests files directly from your code.](Features#22-open-your-unit-tests-files-directly-from-your-code)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[2.3. Shortcuts to rename and delete unit tests file.](Features#23-shortcuts-to-rename-and-delete-unit-tests-file)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[2.4. Customizable new unit tests file template.](Features#24-customizable-new-unit-tests-file-template)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[2.5. Lots of settings to fit your taste.](Features#25-lots-of-settings-to-fit-your-taste)<br>
 
 
 ## 1. `tests_bin` crate
