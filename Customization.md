@@ -1,8 +1,6 @@
 [1. Changing the default bin folder.](Customization#1-changing-the-default-bin-folder)<br>
 [2. Defining a new template for new unit tests file](Customization#2-defining-a-new-template-for-new-unit-tests-file)
 
-(Explain how to change base folder and default template)
-
 ## 1. Changing the default bin folder.
 By default, `tests_bin` places the tests in `tests/unit` folder. You can change that by inserting this value in the `[env]` section of your [.cargo/config.toml](https://doc.rust-lang.org/cargo/reference/config.html).
 ```
