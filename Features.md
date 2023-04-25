@@ -93,4 +93,4 @@ Renaming file will automatically move the file to the new location and clean up 
 In the extension settings, you can define a `.rs` file that the content will be copied into new unit tests file.
 
 ### 2.5. Lots of settings to fit your taste.
-
+![](https://github.com/NickelAngeStudio/tests_bin/blob/main/ext_settings.png?raw=true)
