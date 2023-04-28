@@ -1,3 +1,11 @@
+[1. With an item](#1-with-an-item)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[1.1. Syntax](#11-syntax)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[1.2. Examples](#12-examples)<br>
+[2. Without an item](#2-without-an-item)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[2.1. Syntax](#21-syntax)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[2.2. Examples](#22-examples)<br>
+[3. File path](#3-file-path)<br>
+
 The `tests_bin` crate provides 2 macro for your unit tests. Their usage differ upon if it is for an [item](https://doc.rust-lang.org/reference/items.html) or not.
 
 ## 1. With an [item](https://doc.rust-lang.org/reference/items.html)
