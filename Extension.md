@@ -1,3 +1,6 @@
+## Extension Marketplace
+You can see the extension marketplace [here](). It is free and will remain free.
+
 ## Extension Settings
 This extension contributes the following settings:
 
