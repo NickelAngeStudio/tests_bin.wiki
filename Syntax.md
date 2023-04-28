@@ -52,7 +52,7 @@ When you want to define unit tests anywhere or just use it at the top of the cod
 
 
 ## 3. File path
-File path can include sub-folder separated by `/`.
+File path can include sub-folder separated by `/`. Filename must always include `.rs` extension.
 
 Example
 ```
