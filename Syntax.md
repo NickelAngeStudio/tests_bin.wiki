@@ -18,6 +18,7 @@ When you want to define unit tests for an item such as a function, a struct, an 
 
 > Defining unit tests for struct with a defined module named `circle_module`.
 > ```rust
+> /// This struct is used to calculate circle circumference.
 > #[unit_tests("circle.rs", "circle_module")]
 > pub struct Circle {
 >     radius : f32,
