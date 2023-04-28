@@ -63,7 +63,7 @@ When you want to define unit tests anywhere or just use it at the top of the cod
 File path can include sub-folder separated by `/`. Filename must always include `.rs` extension.
 
 Example
-```
+```rust
 // This would target `tests/unit/calc/operation/add.rs`
 #[unit_tests("calc/operation/add.rs")]
 ```
