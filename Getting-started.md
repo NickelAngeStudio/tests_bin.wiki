@@ -13,7 +13,7 @@ tests_bin = "1.0.0"
 ## 2. Installing the Visual Studio Code extension
 Launch your VS Code Quick Open (Ctrl+P), paste the following command, and press enter.
 ```
-ext install NickelAngeStudio.rust-tests-bin
+ext install nas.rust-tests-bin
 ```
 
 If this doesn't seem to do anything, search `NickelAngeStudio` in your VSCode extension  browser (Ctrl + Shift + X).
